@@ -2,7 +2,7 @@
 
 A Procure-to-Pay (accounts payable) dashboard built in Power BI. It tracks spend, on-time payment, past-due dollars, PO compliance and invoice cycle time, and it flags invoices to review before payment.
 
-![P2P KPI Dashboard](images/dashboard.png)
+![P2P KPI Dashboard](dashboard.png)
 
 ## Business questions
 
@@ -74,30 +74,28 @@ CALCULATE(
 
 **Filtered to August 2026:** the cards, notes and charts all update.
 
-![Dashboard filtered to August](images/dashboard_aug.png)
+![Dashboard filtered to August](dashboard_aug.png)
 
 **Checks page:** the measures validated against Excel and SQL.
 
-![Checks page](images/checks.png)
+![Checks page](checks.png)
 
 ## Repository structure
 
 ```
 p2p-kpi-dashboard/
 ├── README.md
-├── p2p_kpi_dashboard.pbix
-├── data/
-│   └── P2P_Practice_Data_version2.xlsx
-└── images/
-    ├── dashboard.png
-    ├── dashboard_aug.png
-    └── checks.png
+├── p2p_kpi_dashboard.pbix            Power BI report
+├── P2P_Practice_Data_version2.xlsx   Practice data
+├── dashboard.png                     Screenshot: all months
+├── dashboard_aug.png                 Screenshot: filtered to August
+└── checks.png                        Screenshot: Checks page
 ```
 
 ## How to open
 
 1. Download the repository and open `p2p_kpi_dashboard.pbix` in Power BI Desktop.
-2. To refresh the data: **Home → Transform data → Data source settings → Change Source** → choose `data/P2P_Practice_Data_version2.xlsx` → **Refresh**.
+2. To refresh the data: **Home → Transform data → Data source settings → Change Source** → choose `P2P_Practice_Data_version2.xlsx` → **Refresh**.
 
 ## Next steps
 
